@@ -10,14 +10,15 @@ Entry for the [Describe Your Cat in One Line](https://make.fun/bounty/u-jackxyz7
 
 > My orange tabby, missing the tip of his left ear, wakes me at 4 a.m. by dropping my own sock on my face, then supervises breakfast from the chair that used to be mine.
 
-One line, 167 characters: how he looks (orange tabby, ear tip missing),
-how he acts (the 4 a.m. wake-up call), and what he has done (the sock
-heist, the stolen chair). No other cat could wear it.
+One line, 167 characters. It carries three things in a single breath:
+what he looks like (orange tabby, ear tip missing), what he does
+(the 4 a.m. wake-up call), and what he has claimed (the sock heist,
+the stolen chair). No other cat could wear it.
 
 ## How it works
 
 `main.py` (Python 3.13, standard library only) writes that single line,
-deterministically, to `/output/entry.txt`:
+verbatim and deterministically, to `/output/entry.txt`:
 
 ```sh
 python3 main.py
@@ -25,7 +26,8 @@ cat /output/entry.txt
 ```
 
 Two runs produce byte-identical output. No input, no network, no
-randomness.
+randomness — the line is validated (1–200 characters, single line)
+before it is written, and the entry line itself is never changed.
 
 ## License
 
